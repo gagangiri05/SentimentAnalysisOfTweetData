@@ -83,10 +83,6 @@ Each notebook writes its cleaned data to `cleaned_tweets.xlsx`, so running one o
 - **Unlabelled sheets:** the tweet is in the second column, which has no header.
 - **Labels:** `1` positive, `0` neutral, `-1` negative, `2` mixed (removed).
 
-## Known issues
-
-**The F1, precision and recall scores for Obama logistic regression look wrong.** All three are identical to the accuracy, which suggests the saved output came from an earlier version of the cell. Run the cell again before you use them.
-
 ## Project structure
 
 ```text
